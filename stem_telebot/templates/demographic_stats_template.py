@@ -35,10 +35,10 @@ def render_demographic_report(
                 "pending": 0,
                 "rejected": 0,
                 "course_distribution": [
-                    {"label": l, "count": 0, "pct": v} for l, v in zip(course_labels, course_vals)
+                    {"label": label, "count": 0, "pct": v} for label, v in zip(course_labels, course_vals)
                 ],
                 "birth_year_distribution": [
-                    {"label": l, "count": 0, "pct": v} for l, v in zip(birth_labels, birth_vals)
+                    {"label": label, "count": 0, "pct": v} for label, v in zip(birth_labels, birth_vals)
                 ],
                 "members": [],
             }

@@ -12,3 +12,4 @@ pending_deletions.json
 proposeSTEM/
 columnDB.txt
 bot_state.pickle
+tmp/

@@ -98,7 +98,7 @@ class StudentCacheConsumerTests(unittest.TestCase):
         self.assertGreater(stats["cached_at"], 0)
 
     def test_get_registration_stats_all_filters(self):
-        from datetime import datetime, timedelta
+        from datetime import datetime
 
         # Reference anchor: mid-November 2026
         now = datetime(2026, 11, 16, 14, 30, 0)

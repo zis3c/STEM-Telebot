@@ -155,8 +155,7 @@ STEM-Telebot/
 |  |- AUTO_DEPLOY.md               # Tencent deploy guide
 |  |- CONTRIBUTING.md              # Contribution guide
 |  |- INSTALLATION.md              # Full install and setup guide
-|  |- SECURITY.md                  # Security policy
-|  `- STEM Bot Manual Guide.pdf    # User manual
+|  `- SECURITY.md                  # Security policy
 |- scripts/
 |  `- google_apps_script.js        # Apps Script helper for Sheets automation
 |- stem_telebot/
