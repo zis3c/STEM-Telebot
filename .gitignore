@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.env
+.venv
+env/
+venv/
+service_account.json
+last_maint.txt
+pending_deletions.json
+*.log
+proposeSTEM/
+columnDB.txt
+bot_state.pickle
+tmp/
